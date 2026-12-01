@@ -29,6 +29,6 @@ yorker deploy   # create or update the monitors in the file
 - [Documentation](https://yorkermonitoring.com/docs)
 - [Monitoring MCP servers](https://yorkermonitoring.com/docs/guides/monitor-mcp-servers)
 - [CLI on npm](https://www.npmjs.com/package/@yorker/cli)
-- Questions or problems: hello@yorkermonitoring.com
+- Questions or problems: support@yorkermonitoring.com
 
 The formula in this repository is generated automatically on each CLI release.
